@@ -1,0 +1,89 @@
+#span1{
+    font-size: 36px;
+      font-weight: bold;
+      background: linear-gradient(to right, #f97316, #ef4444);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text; /* Firefox support */
+      color: transparent;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      letter-spacing: 2px;
+}
+
+
+#span2{
+    font-size: 50px;
+      background: linear-gradient(to right, #3b82f6, #a855f7, #ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text; /* Firefox ke liye */
+      color: transparent;
+      font-family: Arial, sans-serif;
+      text-align: center;
+}
+
+
+.perfume-card {
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+    position: relative;
+    background-color: #e0e0e0; /* placeholder background */
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+
+  .perfume-card h5 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: white;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+
+  .perfume-card .arrow {
+    font-size: 1.8rem;
+    color: white;
+    margin-bottom: 15px;
+  }
+
+  /* Add hover effect */
+  .perfume-card:hover {
+    filter: brightness(90%);
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  /* Responsive padding */
+  .container {
+    padding: 50px 20px;
+  }
+  footer a:hover {
+    color: #00bfff !important;
+    transition: 0.3s;
+  }
+  footer .bi {
+    transition: transform 0.3s ease;
+  }
+  footer .bi:hover {
+    transform: scale(1.2);
+    color: #00bfff;
+  }
+  
+  /* For small screens */
+  @media (max-width: 576px) {
+    footer img {
+      height: 45px;
+    }
+    footer p, footer a {
+      font-size: 14px;
+    }
+    footer .bi {
+      font-size: 20px;
+    }
+  }
+  
